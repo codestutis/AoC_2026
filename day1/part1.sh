@@ -1,0 +1,1 @@
+sort -n file.txt | uniq -c | sort -rn | head -n 3 | awk '{printf "%d ", $2}' | awk '{print $1 * $2 * $3}'
